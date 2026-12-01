@@ -57,6 +57,7 @@ IRC (Internet Relay Chat) is an open source protocol that can be used for multi-
 - [ircII](http://www.eterna23.net/ircii/) - One of the oldest IRC clients, initially released in 1989. `Linux` `macOS`
 - [BitchX](https://bitchx.sourceforge.net/) - Terminal-based client popular on Unix-like systems. ([screenshots](https://bitchx.sourceforge.net/category/screenshots.html)) `Linux` `macOS` `Windows`
 - [Goguma](https://goguma.im/) - An IRC client for mobile devices, from the creator of soju. ([source](https://codeberg.org/emersion/goguma)) `Android` `Linux`
+- [Oh, Relay?](https://ohrelay.net) - iPhone and iPad client built around the soju bouncer: every network in one app, history from the bouncer, encrypted push notifications. ([App Store](https://apps.apple.com/app/oh-relay/id6832114158)) `iOS`
 
 <!--lint ignore double-link-->
 *More? Clients that include bouncers are found [below](#bouncers).*
