@@ -218,6 +218,7 @@ IRC (Internet Relay Chat) is an open source protocol that can be used for multi-
 
 - [superseriousstats](https://github.com/tommyrot/superseriousstats) - Fast and efficient program to create statistics out of various types of chat logs. `PHP` `Web`
 - [img2irc](https://github.com/waveplate/img2irc) - Convert images to halfblock ANSI or IRC, with a bunch of post-processing filters. `Rust`
+- [RetroHexChat](https://retrohexchat.app) - Self-hostable IRC-style web chat with its own server (not an IRC client): retro mIRC-style look, NickServ/ChanServ, channel modes and slash commands. ([source](https://github.com/rodrigomarchi/retrohexchat)) `Elixir` `Web`
 
 ## Use
 
