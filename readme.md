@@ -57,6 +57,7 @@ IRC (Internet Relay Chat) is an open source protocol that can be used for multi-
 - [ircII](http://www.eterna23.net/ircii/) - One of the oldest IRC clients, initially released in 1989. `Linux` `macOS`
 - [BitchX](https://bitchx.sourceforge.net/) - Terminal-based client popular on Unix-like systems. ([screenshots](https://bitchx.sourceforge.net/category/screenshots.html)) `Linux` `macOS` `Windows`
 - [Goguma](https://goguma.im/) - An IRC client for mobile devices, from the creator of soju. ([source](https://codeberg.org/emersion/goguma)) `Android` `Linux`
+- [Harbor](https://harborirc.app) - Modern IRC client for iPhone, iPad and Android, with no Harbor account and ZNC and Soju bouncer support (Harbor Plus). ([App Store](https://apps.apple.com/app/harbor-modern-irc-client/id6821796990), [Google Play](https://play.google.com/store/apps/details?id=com.netirc.irc)) `iOS` `Android`
 
 <!--lint ignore double-link-->
 *More? Clients that include bouncers are found [below](#bouncers).*
