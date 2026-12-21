@@ -82,6 +82,7 @@ IRC (Internet Relay Chat) is an open source protocol that can be used for multi-
 - [soju](https://codeberg.org/emersion/soju) - A user-friendly IRC bouncer. `Go`
 - [sms-webhook](https://github.com/terminaldweller/sms-webhook) - A simple webhook to receive SMS messages on IRC. `Go`
 - [psyBNC](https://psybnc.org/) - Multi-user, permanent IRC bouncer with encryption support. `Linux`
+  - [psyBNC Droid](https://play.google.com/store/apps/details?id=it.ottobyte.psybnc) - Unofficial port that runs psyBNC on Android 4.4+, with TLS, IPv6 and DCC. ([source](https://github.com/figarocool/psybnc)) `Android` `C` `Java`
 
 ## Daemons
 
@@ -107,6 +108,7 @@ IRC (Internet Relay Chat) is an open source protocol that can be used for multi-
 *IRC users which provide services for humans, e.g. integrations or information.*
 
 - [Eggdrop](https://www.eggheads.org) - Oldest IRC bot still in active development. Feature rich, uses Tcl scripting. ([source](https://github.com/eggheads/eggdrop)) `C`
+  - [Eggdrop Droid](https://play.google.com/store/apps/details?id=it.ottobyte.eggdrop) - Unofficial port that runs Eggdrop 1.10.1 and its Tcl scripts on Android 4.4+. ([source](https://github.com/figarocool/eggdrop-droid)) `Android` `C` `Java`
 - [Sopel](https://sopel.chat) - Tonnes of ready made features, tutorial, fully documented. ([source](https://github.com/sopel-irc/sopel)) `Python`
 - [Limnoria](https://github.com/ProgVal/Limnoria) - Robust, user friendly, developer friendly. `Python`
 - [Twitch Plays](https://github.com/aidanrwt/twitch-plays) - Takes input from the chat and presses the corresponding key. `Python`
