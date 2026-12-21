@@ -57,6 +57,7 @@ IRC (Internet Relay Chat) is an open source protocol that can be used for multi-
 - [ircII](http://www.eterna23.net/ircii/) - One of the oldest IRC clients, initially released in 1989. `Linux` `macOS`
 - [BitchX](https://bitchx.sourceforge.net/) - Terminal-based client popular on Unix-like systems. ([screenshots](https://bitchx.sourceforge.net/category/screenshots.html)) `Linux` `macOS` `Windows`
 - [Goguma](https://goguma.im/) - An IRC client for mobile devices, from the creator of soju. ([source](https://codeberg.org/emersion/goguma)) `Android` `Linux`
+- [iSekur](https://github.com/gcanosa/iSekur) - Colorful terminal client in C++17 with a built-in bouncer and webchat, Lua plugins and themes. ([source](https://github.com/gcanosa/iSekur)) `Linux` `macOS` `Web`
 
 <!--lint ignore double-link-->
 *More? Clients that include bouncers are found [below](#bouncers).*
@@ -94,6 +95,7 @@ IRC (Internet Relay Chat) is an open source protocol that can be used for multi-
 - [Ergo](https://ergo.chat/) - Modern server that's portable and designed around specifications (bleeding-edge IRCv3 support). ([source](https://github.com/ergochat/ergo))
 - [UnrealIRCd](https://www.unrealircd.org) - Modular, advanced IRCd serving thousands of networks since 1999. ([source](https://github.com/unrealircd/unrealircd))
 - [RobustIRC](https://robustirc.net) - IRC server without netsplits. ([source](https://github.com/robustirc/robustirc))
+- [SekurIRCd](https://github.com/gcanosa/SekurIRCd) - Small, secure IRC server written in C: TLS, IRCv3 (SASL, chat history), NickServ/ChanServ-style services and server linking. ([source](https://github.com/gcanosa/SekurIRCd))
 
 ## Services
 
@@ -186,6 +188,7 @@ IRC (Internet Relay Chat) is an open source protocol that can be used for multi-
 - [Snoonet](https://snoonet.org) - Community of redditors and subreddits. ([rules](https://snoonet.org/rules/))
 - [OFTC](https://oftc.net) - Community for free and open source software communities.
 - [LibertaCasa](https://liberta.casa) - Privacy endorsing community serving as a safe and open space for the discussion of various topics.
+- [SekurNet](https://www.sekurnet.org) - Community network running SekurIRCd, with EU and US servers, IPv6, TLS by default and IRCv3. (`irc.sekurnet.org:6697`, webchat at `webchat.sekurnet.org`)
 
 ## Articles
 
