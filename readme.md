@@ -53,6 +53,7 @@ IRC (Internet Relay Chat) is an open source protocol that can be used for multi-
 - [MERK](https://github.com/nutjob-laboratories/merk) - Open source, multiple-document interface GUI client with a rich plugin framework supporting 40+ events; plugins created directly inside the app. `Windows` `macOS` `Linux` `Python`
 - [mIRC](https://www.mirc.co.uk) - One of the most popular IRC clients for Windows, with a built-in scripting language. `Windows`
 - [ObsidianIRC](https://hello.obby.world/) - Modern WebSocket IRC client with Discord-like UI. ([source](https://github.com/obbyworld/obby)) `Linux` `Windows` `macOS` `Android` `iOS` `Web`
+- [PriyoBD Chat](https://priyobd.com/app) - Android IRC client for the Bangladesh/Bengali community. ([source](https://github.com/obujmon/PriyoBD-Chat)) `Android`
 - [XChat](https://xchat.org) - Precursor to HexChat, multi-platform graphical IRC client. `Windows` `Linux`
 - [ircII](http://www.eterna23.net/ircii/) - One of the oldest IRC clients, initially released in 1989. `Linux` `macOS`
 - [BitchX](https://bitchx.sourceforge.net/) - Terminal-based client popular on Unix-like systems. ([screenshots](https://bitchx.sourceforge.net/category/screenshots.html)) `Linux` `macOS` `Windows`
